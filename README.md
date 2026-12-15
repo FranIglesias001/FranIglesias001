@@ -1,6 +1,6 @@
 ### Hi, I'm Francisco 👋
 
-Computer Engineering undergraduate at **Universidade de Vigo (ESEI)** (currently on an Erasmus+ exchange at **University of Oradea**) and Higher Technician in **Networked Computer Systems Administration (ASIR)**.
+Computer Engineering undergraduate at **Universidade de Vigo (ESEI)** and Higher Technician in **Networked Computer Systems Administration (ASIR)**.
 
 My background combines software development with hands-on Linux infrastructure and networking. I am particularly interested in **Linux systems, distributed storage & performance, and network security**.
 
