@@ -10,8 +10,18 @@ My main stack revolves around **Java, Python, C, and SQL**, alongside Linux admi
 
 I've been exploring everything from high-availability Linux setups and custom Python payloads to low-level C programming.
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
 **A few quick facts:**
 
-* **Currently:** Looking for my first open-source issues to tackle before GSoC 2027.
-* **Interests:** Linux internals, storage performance, and network security.
-* **Reach me:** [figlesiasleyra@protonmail.com](mailto:figlesiasleyra@protonmail.com) or on [LinkedIn](https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/).
+- **Currently:** Looking for my first open-source issues to tackle before GSoC 2027.
+- **Interests:** Linux internals, storage performance, and network security.
+- **Reach me:** [figlesiasleyra@protonmail.com](mailto:figlesiasleyra@protonmail.com) or on [LinkedIn](https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/).
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&hide_border=true)
