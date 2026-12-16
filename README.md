@@ -1,5 +1,3 @@
-![Black Hole Banner](./banner.jpeg)
-
 ### Hey there! 👋
 
 I'm Francisco, a Computer Engineering student at Universidade de Vigo (ESEI) and a certified SysAdmin (ASIR).
