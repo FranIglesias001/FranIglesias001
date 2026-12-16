@@ -1,29 +1,17 @@
-### Hi, I'm Francisco 👋
+### Hey there! 👋
 
-Computer Engineering undergraduate at **Universidade de Vigo (ESEI)** and Higher Technician in **Networked Computer Systems Administration (ASIR)**.
+I'm Francisco, a Computer Engineering student at Universidade de Vigo (ESEI) and a certified SysAdmin (ASIR).
 
-My background combines software development with hands-on Linux infrastructure and networking. I am particularly interested in **Linux systems, distributed storage & performance, and network security**.
+I enjoy understanding how systems work under the hood, whether that means configuring Linux servers, deploying honeypots to see what happens on a network, or writing backend logic.
 
----
+Right now, I'm diving deeper into Linux systems, distributed storage, and security, while preparing to contribute to open-source projects for **Google Summer of Code 2027**.
 
-### 🛠️ Technical Stack
+My main stack revolves around **Java, Python, C, and SQL**, alongside Linux administration, Docker, and Git. I also have a background in web fundamentals (HTML, CSS, JavaScript) and databases like PostgreSQL, Oracle, and MongoDB.
 
-* **Languages:** Java, Python, C, SQL / PL-SQL, Bash, JavaScript
-* **Systems & Infrastructure:** Linux Administration, Docker, HAProxy, Keepalived, Git
-* **Databases & Tools:** PostgreSQL, Oracle Database, MySQL, MongoDB, Maven, JUnit
-* **Web Technologies:** HTML5, CSS3
+I've been exploring everything from high-availability Linux setups and custom Python payloads to low-level C programming.
 
----
+**A few quick facts:**
 
-### 🎯 Current Focus
-
-* Contributing to open-source projects in the Linux, distributed systems, and security ecosystems.
-* Exploring **Google Summer of Code (GSoC) 2027** opportunities.
-* Improving low-level systems programming in **C** and **Python**.
-
----
-
-### 📫 Connect with me
-
-* **LinkedIn:** [https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/](https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/)
-* **Email:** figlesiasleyra@protonmail.com
+* **Currently:** Looking for my first open-source issues to tackle before GSoC 2027.
+* **Interests:** Linux internals, storage performance, and network security.
+* **Reach me:** [figlesiasleyra@protonmail.com](mailto:figlesiasleyra@protonmail.com) or on [LinkedIn](https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/).
