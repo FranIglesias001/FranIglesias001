@@ -24,4 +24,4 @@ I've been exploring everything from high-availability Linux setups and custom Py
 - **Interests:** Linux internals, storage performance, and network security.
 - **Reach me:** [figlesiasleyra@protonmail.com](mailto:figlesiasleyra@protonmail.com) or on [LinkedIn](https://www.linkedin.com/in/francisco-iglesias-leyra-577564239/).
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=transparent&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=FranIglesias001&show_icons=true&theme=transparent&hide_border=true)
